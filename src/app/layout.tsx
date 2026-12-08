@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   verification: {
     google:
-      <meta name="google-site-verification" content="A59z9YfrTguusfGtteCBE3irhSSk3FXlVwakwwWB_sc" /> ,
+      "A59z9YfrTguusfGtteCBE3irhSSk3FXlVwakwwWB_sc" ,
   },
 };
 
