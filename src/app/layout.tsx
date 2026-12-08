@@ -38,9 +38,10 @@ export const metadata: Metadata = {
     description:
       "International online chess platform with Stockfish 17, real-time multiplayer, private PIN rooms, AI post-game reviews, academy lessons, and daily tournaments.",
   },
-  verification: process.env.NEXT_PUBLIC_GSC_VERIFICATION
-    ? { google: "A59z9YfrTguusfGtteCBE3irhSSk3FXlVwakwwWB_sc" }
-    : undefined,
+  verification: {
+    google:
+      <meta name="google-site-verification" content="A59z9YfrTguusfGtteCBE3irhSSk3FXlVwakwwWB_sc" /> ,
+  },
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
