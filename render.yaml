@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: puzzly-chess
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DEFAULT_LOCALE
+        value: tr
+      - key: STOCKFISH_PATH
+        value: /usr/games/stockfish
+      - key: AUTH_SECRET
+        generateValue: true
+      - key: ADMIN_SEED_EMAIL
+        value: admin@puzzlychess.local
+      - key: ADMIN_SEED_PASSWORD
+        generateValue: true
